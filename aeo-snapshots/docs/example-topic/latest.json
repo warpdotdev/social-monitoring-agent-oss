@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-01-28T12:00:00Z",
+  "topic": "example topic area",
+  "source": "peec",
+  "source_window": {
+    "start_date": "2026-01-01",
+    "end_date": "2026-01-28"
+  },
+  "project": {
+    "id": "PROJECT_ID",
+    "name": "PROJECT_NAME"
+  },
+  "summary": "Synthetic example snapshot. Replace by running scripts/generate_peec_aeo_snapshot.py against a real Peec MCP export. Do not commit real competitive data.",
+  "prompts": [
+    {
+      "id": "pr_example_1",
+      "text": "how do I get started with <BRAND>?",
+      "volume": 3,
+      "topic_id": "t_example",
+      "tag_ids": []
+    }
+  ],
+  "query_clusters": [
+    {
+      "text": "getting started",
+      "count": 4
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Add a docs section covering this topic area.",
+      "group_type": "owned",
+      "url_classification": "docs",
+      "domain": "docs.example.com",
+      "opportunity_score": null,
+      "relative_opportunity_score": null
+    }
+  ],
+  "source_urls": [
+    {
+      "url": "https://docs.example.com/overview",
+      "title": "Product overview",
+      "classification": "owned",
+      "citation_count": 5,
+      "retrieval_count": 12,
+      "citation_rate": 0.42
+    }
+  ],
+  "candidate_docs_areas": [
+    {
+      "path_hint": "src/content/docs/example-topic/",
+      "reason": "Primary docs area for this topic."
+    }
+  ],
+  "open_questions": [],
+  "generator": {
+    "script": "scripts/generate_peec_aeo_snapshot.py",
+    "terms": [
+      "getting started",
+      "integration",
+      "workflow"
+    ]
+  }
+}

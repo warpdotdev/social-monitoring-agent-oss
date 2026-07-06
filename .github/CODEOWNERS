@@ -1,0 +1,3 @@
+# Optionally assign reviewers for changes to reply-drafting skills.
+# Replace the placeholder with your own GitHub team or usernames.
+# .agents/skills/draft-brand-reply/ @your-org/your-team

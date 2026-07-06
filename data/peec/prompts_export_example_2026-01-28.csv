@@ -1,0 +1,4 @@
+"status","id","prompt","position","sentiment","visibility","volume","top","tags","location","created"
+"active","pr_00000000-0000-0000-0000-000000000001","what's the best tool for professional developers?",2,68,"0.67",3,"Competitor A, Your Brand, Competitor B","brand-agnostic","US","2026-01-01 12:00:00"
+"active","pr_00000000-0000-0000-0000-000000000002","does your brand work well on Windows?",1,60,"1.00",4,"Your Brand, Competitor A","comparison","US","2026-01-01 12:00:00"
+"active","pr_00000000-0000-0000-0000-000000000003","how do I get started with your brand?",1,80,"0.90",2,"Your Brand","how-to","US","2026-01-01 12:00:00"

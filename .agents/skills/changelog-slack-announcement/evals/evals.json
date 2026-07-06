@@ -1,0 +1,23 @@
+{
+  "skill_name": "changelog-slack-announcement",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Generate a concise Slack announcement from the latest <BRAND> changelog. Only include major features from the past 7 days and community highlights. Make it easy to paste into Slack.",
+      "expected_output": "A short Slack-ready message with 2-3 major feature bullets, 2-3 community bullets, backticked GitHub handles, and bare PR URLs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "This changelog post is too long. Cut bug fix highlights and pull out only three major community things with PR links in a Slack-paste-friendly format.",
+      "expected_output": "A concise revision with no dedicated bug-fix section, three community highlights, and PR URLs formatted as bare links rather than Slack API link syntax.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Draft the weekly internal <BRAND> release Slack post from changelog entries. Don't highlight tiny features. Emphasize community contributors without accidentally pinging GitHub handles.",
+      "expected_output": "A concise Slack draft that clusters related product items into major themes and wraps GitHub handles in backticks.",
+      "files": []
+    }
+  ]
+}

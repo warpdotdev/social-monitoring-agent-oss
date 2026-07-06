@@ -1,0 +1,15 @@
+{
+  "_comment": "Configure the shared/customer Slack channels you want to analyze. These are placeholders — replace with your own channel names and IDs. Find a channel ID in Slack via channel details or conversations.list.",
+  "channels": [
+    {
+      "channel_name": "shared-customer-a",
+      "channel_id": "C000000000A",
+      "notes": "Example shared/Slack Connect channel."
+    },
+    {
+      "channel_name": "shared-customer-b",
+      "channel_id": "C000000000B",
+      "notes": ""
+    }
+  ]
+}

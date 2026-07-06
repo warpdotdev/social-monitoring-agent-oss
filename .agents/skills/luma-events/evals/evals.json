@@ -1,0 +1,23 @@
+{
+  "skill_name": "luma-events",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create three Luma livestreams from https://luma.com/abya5kjm on the next three Thursdays at 2pm ET. Leave livestream links empty.",
+      "expected_output": "Uses the bundled script with the reference URL, default Thursday 2pm ET schedule, and --execute after confirming clear intent.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Clone this Luma event https://luma.com/abya5kjm for June 4, June 11, and June 18 at 11am Pacific. Rename them Office Hours.",
+      "expected_output": "Runs the bundled script with explicit dates, America/Los_Angeles timezone, 11:00 time, and title override.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make Luma onboarding events every Thursday between 2026-05-07 and 2026-05-21 using the reference Luma.",
+      "expected_output": "Uses the default reference URL and --range with Thursday weekly filtering.",
+      "files": []
+    }
+  ]
+}

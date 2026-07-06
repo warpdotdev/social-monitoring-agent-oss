@@ -1,0 +1,9 @@
+# Python dependencies for chart-generating skills (e.g. reaction-analytics).
+# Everything else in this repo uses only the Python standard library, so you
+# only need these if you run a skill that renders charts.
+#
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#
+matplotlib>=3.7
+numpy>=1.24

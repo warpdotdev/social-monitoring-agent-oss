@@ -1,0 +1,23 @@
+{
+  "skill_name": "triage-community-message",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run the scheduled community message triage for #community-mentions using the default 90-minute lookback and 20-minute grace period.",
+      "expected_output": "Collects recent community Slack messages, filters unanswered items, groups bursts, deduplicates against #community-mentions, applies a relevance gate, and posts cards for relevant unanswered messages.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Triage recent unanswered community Slack messages and include relevant GitHub issue links in the #community-mentions cards.",
+      "expected_output": "Each posted card includes source channel, author display name, source link, message excerpt, suggested reply, related GitHub issues or none found and best people to answer without pinging anyone.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Run community message triage after several sequential messages from the same author in one channel.",
+      "expected_output": "Sequential top-level messages from the same author and channel are grouped into one card and deduped by the canonical source permalink.",
+      "files": []
+    }
+  ]
+}

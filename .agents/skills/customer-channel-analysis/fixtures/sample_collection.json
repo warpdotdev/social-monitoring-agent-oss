@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-05-26T12:00:00+00:00",
+  "days": 30,
+  "channel_count": 1,
+  "channels": [
+    {
+      "channel_name": "sample-customer-channel",
+      "channel_id": "C0000000000",
+      "notes": "Synthetic fixture for skill evaluation.",
+      "is_private": false,
+      "oldest_datetime": "2026-04-26T12:00:00+00:00",
+      "latest_datetime": "2026-05-26T12:00:00+00:00",
+      "top_level_count": 3,
+      "thread_reply_count": 3,
+      "messages": [
+        {
+          "ts": "1777200000.000000",
+          "datetime": "2026-04-26T12:00:00+00:00",
+          "user_id": "U_CUSTOMER_1",
+          "user_label": "Customer Engineer",
+          "text": "We are trying to understand which <BRAND> features fit our team's workflows.",
+          "reply_count": 2,
+          "reactions": [
+            {
+              "name": "eyes",
+              "count": 2
+            }
+          ],
+          "replies": [
+            {
+              "ts": "1777200300.000000",
+              "datetime": "2026-04-26T12:05:00+00:00",
+              "user_id": "U_HOME_1",
+              "user_label": "<BRAND> DevEx",
+              "text": "Happy to help map <BRAND> features to your workflows, depending on whether the work is interactive or runs in the background.",
+              "reactions": [],
+              "channel_id": "C0000000000",
+              "thread_ts": "1777200000.000000",
+              "user_team_id": "T_HOME",
+              "workspace_label": "Home Org",
+              "is_home_team": true,
+              "is_customer_side": false,
+              "home_team_id": "T_HOME",
+              "home_team_label": "Home Org"
+            },
+            {
+              "ts": "1777200600.000000",
+              "datetime": "2026-04-26T12:10:00+00:00",
+              "user_id": "U_CUSTOMER_2",
+              "user_label": "Platform Lead",
+              "text": "A decision guide would help us share this internally.",
+              "reactions": [
+                {
+                  "name": "plus1",
+                  "count": 3
+                }
+              ],
+              "channel_id": "C0000000000",
+              "thread_ts": "1777200000.000000",
+              "user_team_id": "T_CUSTOMER",
+              "workspace_label": "Customer Workspace",
+              "is_home_team": false,
+              "is_customer_side": true,
+              "home_team_id": "T_HOME",
+              "home_team_label": "Home Org"
+            }
+          ],
+          "channel_id": "C0000000000",
+          "user_team_id": "T_CUSTOMER",
+          "workspace_label": "Customer Workspace",
+          "is_home_team": false,
+          "is_customer_side": true,
+          "home_team_id": "T_HOME",
+          "home_team_label": "Home Org"
+        },
+        {
+          "ts": "1777718400.000000",
+          "datetime": "2026-05-02T12:00:00+00:00",
+          "user_id": "U_CUSTOMER_3",
+          "user_label": "Admin",
+          "text": "Is there documentation on team setup and permissions for a larger rollout?",
+          "reply_count": 1,
+          "reactions": [],
+          "replies": [
+            {
+              "ts": "1777719000.000000",
+              "datetime": "2026-05-02T12:10:00+00:00",
+              "user_id": "U_CUSTOMER_1",
+              "user_label": "Customer Engineer",
+              "text": "We also need to understand what is visible to admins.",
+              "reactions": [],
+              "channel_id": "C0000000000",
+              "thread_ts": "1777718400.000000",
+              "user_team_id": "T_CUSTOMER",
+              "workspace_label": "Customer Workspace",
+              "is_home_team": false,
+              "is_customer_side": true,
+              "home_team_id": "T_HOME",
+              "home_team_label": "Home Org"
+            }
+          ],
+          "channel_id": "C0000000000",
+          "user_team_id": "T_CUSTOMER",
+          "workspace_label": "Customer Workspace",
+          "is_home_team": false,
+          "is_customer_side": true,
+          "home_team_id": "T_HOME",
+          "home_team_label": "Home Org"
+        },
+        {
+          "ts": "1778236800.000000",
+          "datetime": "2026-05-08T12:00:00+00:00",
+          "user_id": "U_CUSTOMER_2",
+          "user_label": "Platform Lead",
+          "text": "Several engineers are evaluating <BRAND> but we need examples of good starting use cases.",
+          "reply_count": 0,
+          "reactions": [
+            {
+              "name": "plus1",
+              "count": 4
+            }
+          ],
+          "replies": [],
+          "channel_id": "C0000000000",
+          "user_team_id": "T_CUSTOMER",
+          "workspace_label": "Customer Workspace",
+          "is_home_team": false,
+          "is_customer_side": true,
+          "home_team_id": "T_HOME",
+          "home_team_label": "Home Org"
+        }
+      ],
+      "is_ext_shared": true,
+      "shared_team_ids": [
+        "T_HOME",
+        "T_CUSTOMER"
+      ],
+      "shared_workspace_labels": [
+        "Home Org",
+        "Customer Workspace"
+      ]
+    }
+  ],
+  "home_team_id": "T_HOME",
+  "home_team_label": "Home Org"
+}

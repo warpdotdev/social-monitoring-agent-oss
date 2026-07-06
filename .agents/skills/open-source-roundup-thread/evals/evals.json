@@ -1,0 +1,23 @@
+{
+  "skill_name": "open-source-roundup-thread",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a Typefully draft thread for the <BRAND> brand account from this brief: theme is platform fixes. Include these PRs: https://github.com/your-org/your-repo/pull/9476, https://github.com/your-org/your-repo/pull/9322, https://github.com/your-org/your-repo/pull/9640. Use the reference thread https://x.com/your-org/status/2049611416219627898 and make X/Bluesky threads plus a LinkedIn single post.",
+      "expected_output": "Creates a Typefully draft for the <BRAND> social set, uses Typefully MCP, verifies PR state, avoids calling open PRs shipped, and reports private/share URLs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Round up the best community-authored PRs from your-org/your-repo this week and make a Typefully thread in the same style as our open source contribution thread. If LinkedIn is configured, make that a single post.",
+      "expected_output": "Searches GitHub for recent community PRs, selects the strongest items, drafts platform-specific copy, and creates a Typefully draft with caveats in the scratchpad.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Turn this Slack note into a Typefully draft: community helped fix path handling and keyboard shortcuts; maintainers also fixed a long-standing <FEATURE> bug. Keep it from sounding too salesy.",
+      "expected_output": "Asks only for blocking missing details or proceeds with bounded copy, avoids hype, creates a draft only after confirming Typefully MCP/social set, and includes X/Bluesky thread plus LinkedIn post.",
+      "files": []
+    }
+  ]
+}

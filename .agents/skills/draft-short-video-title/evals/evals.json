@@ -1,0 +1,23 @@
+{
+  "skill_name": "draft-short-video-title",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Suggest titles for the 4 most recent videos in ~/Downloads. These are <BRAND> YouTube Shorts and TikTok posts. Use https://www.youtube.com/@your-org/shorts as reference for top performer style.",
+      "expected_output": "Identifies the newest video files, reads/transcribes or otherwise summarizes them, then returns concise developer-facing title recommendations with alternates and separates hashtag guidance from titles.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I have these clips: fraud-agent.mp4, apps-obsolete.mp4, agentic-coding.mp4. Make titles that feel like our popular Shorts, not polished blog headlines. No hashtags in the title.",
+      "expected_output": "Produces short, broad, punchy titles using patterns like This/Why/Every/Stop, avoids hashtags in titles, and explains the rationale based on each clip's core claim.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Use these three reference videos and title this new clip for TikTok + YouTube Shorts. Include hashtag recommendations too, but keep titles clean.",
+      "expected_output": "Extracts reference title patterns, drafts platform-appropriate clean titles for the new clip, and gives separate YouTube/TikTok hashtag recommendations.",
+      "files": []
+    }
+  ]
+}
