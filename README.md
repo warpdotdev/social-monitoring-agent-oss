@@ -8,52 +8,67 @@ harness that loads skills from `.agents/skills/`) and are **brand-neutral**:
 configure them for your own brand, repository, and Slack workspace via
 environment variables. Nothing brand-specific is hardcoded.
 
-## Prerequisites
+## How to deploy
+
+In an agent that loads skills from `.agents/skills/` (e.g. Warp/Oz), paste
+this prompt — from inside a clone of this repo, or from anywhere after
+telling the agent about this repo's URL:
+
+> Run the setup skill
+
+The [`setup` skill](.agents/skills/setup/SKILL.md) clones the repo if needed
+(or finds an existing checkout), checks prerequisites, creates `.env` from the
+template, walks you through credentials for only the skill groups you want,
+and verifies readiness with `.agents/skills/setup/scripts/check_setup.py`. It
+is safe to re-run anytime.
+
+Or set up manually — the steps below are the human-readable reference for what
+the setup skill does.
+
+### Manual setup (reference)
+
+Prerequisites:
 
 - **An agent/harness** that loads skills from `.agents/skills/` (e.g. Warp or
   Oz). The reward-triage skills additionally require Warp/Oz cloud-agent
   orchestration — see [What each skill needs](#what-each-skill-needs).
-- **Python 3** — most scripts use only the standard library. Chart generation
-  (e.g. `reaction-analytics`) also needs `matplotlib` and `numpy`; see
-  `requirements.txt` and [Setup](#setup).
+- **Python 3** — most scripts use only the standard library.
 - **Node.js 18+** — only for the Typefully CLI.
 - **Optional CLIs**, used by some skills: `gh` (GitHub metrics/PRs), a Google
   Workspace CLI (`gog` or `gws`, for Sheets-backed skills), and
   `gifsicle`/`ffmpeg`/`gifski` (for `optimize-gif`; via Homebrew on macOS).
 
-## Setup
+Steps:
 
 1. **Configure environment.** Copy the template and fill in your own values:
    ```sh
    cp .env.example .env
    ```
-   Set the tokens, channel IDs, and repo owner/name for the skills you plan to
-   use. `.env` is git-ignored and scripts auto-load it. You only need values for
-   the skills you actually run (see [What each skill needs](#what-each-skill-needs)).
-2. **Understand the layout.** Skills live under `.agents/skills/<skill-name>/`.
-   Each has a `SKILL.md` plus optional `scripts/`, `references/`, `fixtures/`,
-   and `evals/`.
-3. **(Optional) Install chart dependencies.** Only needed for chart-generating
-   skills (e.g. `reaction-analytics`); every other script uses the Python
-   standard library.
+   `.env` is git-ignored and scripts auto-load it. You only need values for the
+   skills you actually run (see [What each skill needs](#what-each-skill-needs)).
+2. **(Optional) Install chart dependencies.** Only needed for chart-generating
+   skills (e.g. `reaction-analytics`):
    ```sh
    python3 -m venv .venv
    .venv/bin/pip install -r requirements.txt
    ```
-4. **Install optional tooling** only for the skills you need (see Prerequisites).
+3. **Install optional tooling** only for the skills you need (see above).
+4. **Verify.** Check which skill groups are ready:
+   ```sh
+   python3 .agents/skills/setup/scripts/check_setup.py
+   ```
 
 ## Usage
 
-There is no build step — skills are Markdown instructions (`SKILL.md`) plus
-supporting scripts. There are two ways to use them:
+There is no build step — skills live under `.agents/skills/<skill-name>/`, each
+a `SKILL.md` plus optional `scripts/`, `references/`, `fixtures/`, and `evals/`.
+Two ways to use them:
 
-- **Through an agent (primary).** Point an agent that supports the
-  `.agents/skills/` convention (e.g. Warp/Oz) at this repo. The agent loads a
-  skill automatically when your request matches its description — for example,
-  "give me a daily mentions recap" triggers `daily-mentions-summary`. You can
-  also ask for a skill by name.
-- **Running scripts directly.** Many skills ship runnable scripts you can call
-  yourself; they read config from `.env` or the environment. For example:
+- **Through an agent (primary).** The agent loads a skill automatically when
+  your request matches its description — for example, "give me a daily mentions
+  recap" triggers `daily-mentions-summary`. You can also ask for a skill by name.
+- **Running scripts directly.** Many skills ship runnable scripts that read
+  config from `.env` or the environment. For example:
   ```sh
   python3 .agents/skills/reaction-analytics/scripts/collect_data.py 14
   ```
