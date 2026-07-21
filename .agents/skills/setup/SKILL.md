@@ -54,9 +54,19 @@ Check and report (do not install anything yet):
 python3 --version        # required — most scripts are stdlib-only
 node --version           # optional — only for the Typefully CLI (needs 18+)
 gh auth status           # optional — easiest GitHub auth for metrics skills
+oz whoami                # optional — only for Oz scheduled agents / reward-triage skills
 ```
 
 If `python3` is missing, stop and help the user install it first.
+
+If `oz` is missing and the user wants Oz cloud/scheduled runs: if the
+[Warp app](https://docs.warp.dev/getting-started/installation-and-setup) is
+already installed, the CLI ships with it. Otherwise, prefer the standalone Oz
+CLI — there is no need to install the full Warp app just for the CLI. See
+[Installing the CLI](https://docs.warp.dev/reference/cli#installing-the-cli);
+on macOS: `brew tap warpdotdev/warp && brew install --cask oz`. If `oz whoami`
+reports not authenticated, run `oz login` (or export `WARP_API_KEY` in
+CI/headless environments).
 
 ### Step 2: Create `.env`
 
